@@ -42,7 +42,7 @@ const TEAM = [
     { name: 'Ruijia Zhang', handle: 'Richard-ZZZ', affiliation: 'Johns Hopkins University' },
     { name: 'Ziqi Zhou', handle: 'ziqi-zhou02', affiliation: 'Duke University' },
     { name: 'Jiankai Sun', handle: 'Jiankai-Sun', affiliation: 'Independent Researcher' },
-    { name: 'Junwei He', handle: 'jweihe', affiliation: 'ModelBest' },
+    { name: 'Junwei He', handle: 'jweihe', affiliation: 'University of Chinese Academy of Sciences' },
     { name: 'Jiaye Lin', handle: 'ljy2222', affiliation: 'Tsinghua University' },
     { name: 'Maoqi Liu', handle: 'Estrellajer', affiliation: 'Beijing University of Posts and Telecommunications' },
     { name: 'Qingle Liu', handle: 'Aoraku', affiliation: 'Tsinghua University' },
@@ -56,8 +56,8 @@ const TEAM = [
 
 /* The institution wall below the team grid, in display order:
    Tsinghua first, then Stanford and Cornell, the remaining
-   universities by QS / public standing; ModelBest and Shanghai
-   Innovation Institute sit directly after Shanghai Jiao Tong
+   universities by QS / public standing; Shanghai
+   Innovation Institute sits directly after Shanghai Jiao Tong
    University, FusionBrain Lab at the end. */
 const INSTITUTIONS = [
     'Tsinghua University',
@@ -75,7 +75,6 @@ const INSTITUTIONS = [
     'Chinese University of Hong Kong',
     'Fudan University',
     'Shanghai Jiao Tong University',
-    'ModelBest',
     'Shanghai Innovation Institute',
     'LMU Munich',
     'University of Washington',
